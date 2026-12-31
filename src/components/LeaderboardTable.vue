@@ -26,14 +26,12 @@
         </tr>
       </tbody>
 
-      <tbody v-else>
+            <tbody v-else>
         <tr>
           <td class="empty-state" colspan="4" role="status">
-  <div class="empty-state__content">
-    <strong>No players match your search.</strong>
-    <p>Try a different search term.</p>
-  </div>
-</td>
+            <strong>No players match your search.</strong>
+            <p>Try a different search term.</p>
+          </td>
         </tr>
       </tbody>
     </table>
@@ -92,6 +90,11 @@ tbody tr:hover {
   color: rgba(255,255,255,0.78);
 }
 .empty-state__content p {
+  margin: 8px 0 0;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+.empty-state p {
   margin: 8px 0 0;
   font-size: 0.9rem;
   opacity: 0.8;
