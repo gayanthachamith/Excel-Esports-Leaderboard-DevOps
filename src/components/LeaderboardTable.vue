@@ -29,8 +29,11 @@
       <tbody v-else>
         <tr>
           <td class="empty-state" colspan="4" role="status">
-            No players match your search.
-          </td>
+  <div class="empty-state__content">
+    <strong>No players match your search.</strong>
+    <p>Try a different search term.</p>
+  </div>
+</td>
         </tr>
       </tbody>
     </table>
@@ -87,5 +90,10 @@ tbody tr:hover {
   padding: 28px 16px;
   text-align: center;
   color: rgba(255,255,255,0.78);
+}
+.empty-state__content p {
+  margin: 8px 0 0;
+  font-size: 0.9rem;
+  opacity: 0.8;
 }
 </style>
